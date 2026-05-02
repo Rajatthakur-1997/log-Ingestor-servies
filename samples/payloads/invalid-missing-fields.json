@@ -1,0 +1,4 @@
+{
+  "level": "error",
+  "message": "Incomplete event — missing resource and trace identifiers"
+}

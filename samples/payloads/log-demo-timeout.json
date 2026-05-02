@@ -1,0 +1,12 @@
+{
+  "level": "warn",
+  "message": "Upstream timeout after 30s calling inventory service",
+  "resourceId": "server-1234",
+  "timestamp": "2024-06-01T12:31:15Z",
+  "traceId": "trace-inv-404",
+  "spanId": "span-http-client",
+  "commit": "a1b2c3d",
+  "metadata": {
+    "parentResourceId": "server-0987"
+  }
+}

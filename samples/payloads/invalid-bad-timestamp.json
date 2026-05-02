@@ -1,0 +1,10 @@
+{
+  "level": "info",
+  "message": "Bad timestamp example",
+  "resourceId": "server-1",
+  "timestamp": "not-a-valid-iso-date",
+  "traceId": "t1",
+  "spanId": "s1",
+  "commit": "abc1234",
+  "metadata": {}
+}

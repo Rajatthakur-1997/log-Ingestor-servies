@@ -1,0 +1,12 @@
+{
+  "level": "info",
+  "message": "Payment processed successfully for order 9912",
+  "resourceId": "payment-worker-7",
+  "timestamp": "2024-06-01T12:30:00Z",
+  "traceId": "trace-pay-001",
+  "spanId": "span-checkout",
+  "commit": "a1b2c3d",
+  "metadata": {
+    "parentResourceId": "api-gateway-prod"
+  }
+}

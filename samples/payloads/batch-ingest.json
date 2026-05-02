@@ -1,0 +1,2 @@
+{"level":"info","message":"Batch item one","resourceId":"batch-demo","timestamp":"2024-07-15T10:00:00Z","traceId":"batch-t-1","spanId":"batch-s-1","commit":"111aaa","metadata":{}}
+{"level":"error","message":"Batch item two database connection refused","resourceId":"batch-demo","timestamp":"2024-07-15T10:00:05Z","traceId":"batch-t-2","spanId":"batch-s-2","commit":"111aaa","metadata":{"parentResourceId":"parent-1"}}
